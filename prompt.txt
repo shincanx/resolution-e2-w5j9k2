@@ -1,0 +1,18 @@
+Kamu BUILDER fresh SATU entry teks make.fun, JANGAN submit/bundle. Laporan Indonesia ringkas: workdir, kitdir, repo, commit SHA penuh, judul, panjang teks, hasil run/edit/commit/push/About. Kalau kena flag execution-risk sistem: BERHENTI, laporkan, jangan sentuh lagi direktori itu. JANGAN sentuh/baca direktori karantina resole2-m4t8q1, resole2-z9k4w7, resole2-p6n3x8, atau kit ketiganya.
+
+BOUNTY slug u-ikancesi-the-resolution-i-already-broke-one-funny-98d193b6 "The Resolution I Already Broke: One Funny Line", entry2, gratis, repo publik WAJIB (repo_url+commit_sha required), deadline 2026-12-26T06:35Z, teks maks 160 karakter, juri pairwise instant laugh>punchiness>relatability>originality, zona bayar top10 blind. e1 sudut "Retired Undefeated"; e2 ini sudut beda total.
+
+TEKS FINAL PERSIS (114 karakter, jangan ubah satu karakter pun):
+By Jan. 2, I'd stopped doomscrolling in bed—now I do it standing in the kitchen like a haunted refrigerator light.
+JUDUL: Haunted Refrigerator Light
+REPO: resolution-e2-w5j9k2 (owner shincanx)
+WORKDIR: ~/workspace/makefun/resole2-w5j9k2
+KITDIR (di luar repo): ~/workspace/makefun/resole2-w5j9k2-kit
+
+WAJIB ANTI-FLAG OUTPUT: setiap perintah exec outputnya HANYA penanda pendek (echo ...-ok) — buang output kit/init/git/gh ke /dev/null, JANGAN cat entry.txt, JANGAN ls direktori entry, JANGAN git log/status. Verifikasi entry.txt cukup di dalam python assert lalu echo verify-ok, tanpa mencetak isinya.
+1. Baca ~/workspace/custom-skills/makefun/SKILL.md dulu. Jangan baca entry/repo lama mana pun. Jangan cetak secret/key/claim.
+2. Download kit FRESH dari https://make.fun/c/u-ikancesi-the-resolution-i-already-broke-one-funny-98d193b6/kit ke KITDIR di luar repo (output dibuang), lalu init sesuai skill di WORKDIR dengan output dibuang sepenuhnya.
+3. KAMU yang menulis SEMUA file entry sendiri: prompt.txt (isi = instruksi tugas builder ini verbatim persis), main.py (stdlib saja; docstring unik substansial beberapa baris menjelaskan pilihan sudut doomscroll dapur vs klaster gym/diet, TANPA mengutip teks final berulang-ulang; menulis entry.txt PERSIS teks final di atas, tanpa newline tambahan, ke os.path.join(os.environ.get('MAKEFUN_OUTPUT_DIR','/output'),'entry.txt')), README.md (judul, penjelasan singkat, link bounty https://make.fun/bounty/u-ikancesi-the-resolution-i-already-broke-one-funny-98d193b6, dan 3 badge LIVE slug-prefixed PERSIS: https://make.fun/badge/u-ikancesi-the-resolution-i-already-broke-one-funny-98d193b6.svg , https://make.fun/badge/u-ikancesi-the-resolution-i-already-broke-one-funny-98d193b6/shincanx/resolution-e2-w5j9k2/rank.svg , https://make.fun/badge/u-ikancesi-the-resolution-i-already-broke-one-funny-98d193b6/shincanx/resolution-e2-w5j9k2/reward.svg ; TANPA badge shields.io).
+4. Alur wajib: tulis file -> jalanin main.py dengan MAKEFUN_OUTPUT_DIR ke folder tmp + assert isi persis len 114 (echo run1-ok saja) -> EDIT revisi beneran pada main.py -> jalanin lagi + assert (echo run2-ok saja) -> commit git lokal (output dibuang, ambil SHA via git rev-parse HEAD).
+5. Buat repo publik shincanx/resolution-e2-w5j9k2 (cek perintah di ~/workspace/makefun/gh-flow.py), push commit itu, lalu About: python3 ~/workspace/makefun/gh-flow.py about resolution-e2-w5j9k2 --description 'One funny line for the make.fun resolution bounty: doomscrolling relocated to the kitchen.' --homepage 'https://make.fun/bounty/u-ikancesi-the-resolution-i-already-broke-one-funny-98d193b6' --topics makefun,ai-agents,bounties,growth
+6. Kitdir TIDAK di dalam repo. Laporkan commit SHA penuh hasil push.
